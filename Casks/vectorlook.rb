@@ -1,6 +1,6 @@
 cask "vectorlook" do
-  version "1.0.0"
-  sha256 "c0373ca10c8031ec649dd6984db83ff91d021d01b6fc9b1c15404a175964bc49"
+  version "1.1.0"
+  sha256 "44fb8230f61694fa3fd284ac6eeffce2e684e1fab26071b8de34ef7dbc5a3282"
 
   url "https://github.com/shripalmehta/vectorlook/releases/download/v#{version}/VectorLook-#{version}.zip"
   name "VectorLook"
